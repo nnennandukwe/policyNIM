@@ -4,7 +4,8 @@ Local setup requires PolicyNIM 0.3.0 or later. Install or upgrade with
 `uv tool install --python 3.11 --upgrade 'policynim>=0.3.0'`, then run `policynim setup`.
 For PostgreSQL, install its optional driver before setup with
 `uv tool install --python 3.11 --upgrade 'policynim[vector-postgres]>=0.3.0'`.
-From a source checkout, run:
+If you are working from a source checkout, run the setup commands from the
+repository root, starting with `uv sync --locked`.
 
 ```bash
 uv sync --locked
